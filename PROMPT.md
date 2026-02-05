@@ -1,0 +1,1 @@
+we need to prepare and publish on github new repository with new skill based on rules how to properly format message in JIRA ticket from https://jira.atlassian.com/secure/WikiRendererHelpAction.jspa?section=all my expectation that new skill could be installed for Claude Code, VS Code
