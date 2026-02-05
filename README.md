@@ -49,3 +49,7 @@ To install the `jira-formatting` skill:
 ## Contributing
 
 Suggestions and improvements are welcome.  Please follow the Atlassian Text Formatting Notation guidelines when proposing new snippets or examples.
+
+## LLM used
+
+This skill and the accompanying VS Code snippet extension were generated using OpenAI’s ChatGPT. The model summarised Atlassian’s Text Formatting Notation documentation and produced the YAML skill and snippet definitions. The skill can be installed in Claude Code and the snippets can be used in VS Code.
