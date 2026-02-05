@@ -1,0 +1,165 @@
+{
+  "Jira Bold": {
+    "prefix": "jira-bold",
+    "body": "*${1:${TM_SELECTED_TEXT}}*",
+    "description": "Wrap selection or text in Jira bold notation (*text*)."
+  },
+  "Jira Italic": {
+    "prefix": "jira-italic",
+    "body": "_${1:${TM_SELECTED_TEXT}}_",
+    "description": "Wrap selection or text in Jira italic notation (_text_)."
+  },
+  "Jira Citation": {
+    "prefix": "jira-citation",
+    "body": "??${1:${TM_SELECTED_TEXT}}??",
+    "description": "Wrap text in Jira citation notation (??citation??)."
+  },
+  "Jira Strikethrough": {
+    "prefix": "jira-strike",
+    "body": "-${1:${TM_SELECTED_TEXT}}-",
+    "description": "Wrap text in Jira strikethrough notation (-text-)."
+  },
+  "Jira Inserted": {
+    "prefix": "jira-insert",
+    "body": "+${1:${TM_SELECTED_TEXT}}+",
+    "description": "Wrap text in Jira inserted/underline notation (+text+)."
+  },
+  "Jira Superscript": {
+    "prefix": "jira-super",
+    "body": "^${1:${TM_SELECTED_TEXT}}^",
+    "description": "Wrap text in Jira superscript notation (^text^)."
+  },
+  "Jira Subscript": {
+    "prefix": "jira-sub",
+    "body": "~${1:${TM_SELECTED_TEXT}}~",
+    "description": "Wrap text in Jira subscript notation (~text~)."
+  },
+  "Jira Monospace": {
+    "prefix": "jira-code-inline",
+    "body": "{{${1:${TM_SELECTED_TEXT}}}}",
+    "description": "Wrap text in Jira monospace/code notation ({{text}})."
+  },
+  "Jira Blockquote": {
+    "prefix": "jira-quote-block",
+    "body": [
+      "bq. ${1:Quoted text}"
+    ],
+    "description": "Insert a Jira block quote (bq. prefix)."
+  },
+  "Jira Quote Macro": {
+    "prefix": "jira-quote",
+    "body": [
+      "{quote}",
+      "${1:Quoted paragraph}",
+      "{quote}"
+    ],
+    "description": "Insert a multi‑paragraph quote using {quote} tags."
+  },
+  "Jira Color": {
+    "prefix": "jira-color",
+    "body": "{color:${1:red}}${2:text}{color}",
+    "description": "Wrap text in Jira color macro."
+  },
+  "Jira Heading 1": {
+    "prefix": "jira-h1",
+    "body": "h1. ${1:Heading}",
+    "description": "Insert a level‑1 Jira heading."
+  },
+  "Jira Heading 2": {
+    "prefix": "jira-h2",
+    "body": "h2. ${1:Heading}",
+    "description": "Insert a level‑2 Jira heading."
+  },
+  "Jira Heading 3": {
+    "prefix": "jira-h3",
+    "body": "h3. ${1:Heading}",
+    "description": "Insert a level‑3 Jira heading."
+  },
+  "Jira Heading 4": {
+    "prefix": "jira-h4",
+    "body": "h4. ${1:Heading}",
+    "description": "Insert a level‑4 Jira heading."
+  },
+  "Jira Heading 5": {
+    "prefix": "jira-h5",
+    "body": "h5. ${1:Heading}",
+    "description": "Insert a level‑5 Jira heading."
+  },
+  "Jira Heading 6": {
+    "prefix": "jira-h6",
+    "body": "h6. ${1:Heading}",
+    "description": "Insert a level‑6 Jira heading."
+  },
+  "Jira Horizontal Rule": {
+    "prefix": "jira-hr",
+    "body": "----",
+    "description": "Insert a horizontal rule (----)."
+  },
+  "Jira External Link": {
+    "prefix": "jira-link",
+    "body": "[${1:Text}|${2:http://example.com}]",
+    "description": "Insert an external link with alias."
+  },
+  "Jira Anchor Link": {
+    "prefix": "jira-anchor-link",
+    "body": "[#${1:anchor}]",
+    "description": "Insert an internal anchor link."
+  },
+  "Jira Attachment Link": {
+    "prefix": "jira-attachment-link",
+    "body": "[^${1:filename.ext}]",
+    "description": "Insert a link to an attached file."
+  },
+  "Jira Email Link": {
+    "prefix": "jira-email",
+    "body": "[mailto:${1:user@example.com}]",
+    "description": "Insert a mailto link."
+  },
+  "Jira File Link": {
+    "prefix": "jira-file",
+    "body": "[file:///c:/${1:path/to/file}]",
+    "description": "Insert a link to a local file."
+  },
+  "Jira Anchor Macro": {
+    "prefix": "jira-anchor-macro",
+    "body": "{anchor:${1:name}}",
+    "description": "Insert an anchor macro."
+  },
+  "Jira Bulleted List": {
+    "prefix": "jira-bullet",
+    "body": "* ${1:item}",
+    "description": "Insert a Jira bulleted list item. Repeat '*' for nested levels."
+  },
+  "Jira Numbered List": {
+    "prefix": "jira-number",
+    "body": "# ${1:item}",
+    "description": "Insert a Jira numbered list item. Repeat '#' for nested levels."
+  },
+  "Jira Table": {
+    "prefix": "jira-table",
+    "body": [
+      "||${1:Heading 1}||${2:Heading 2}||${3:Heading 3}||",
+      "|${4:Row1Col1}|${5:Row1Col2}|${6:Row1Col3}|",
+      "|${7:Row2Col1}|${8:Row2Col2}|${9:Row2Col3}|"
+    ],
+    "description": "Insert a basic Jira table with a header and two rows."
+  },
+  "Jira Code Block": {
+    "prefix": "jira-code-block",
+    "body": [
+      "{code:${1:language}}",
+      "${2:// your code here}",
+      "{code}"
+    ],
+    "description": "Insert a Jira code block with an optional language."
+  },
+  "Jira Panel": {
+    "prefix": "jira-panel",
+    "body": [
+      "{panel:title=${1:Title}|borderStyle=${2:solid}|borderColor=${3:#ccc}|titleBGColor=${4:#F7D6C1}|bgColor=${5:#FFFFCE}}",
+      "${6:Panel content}",
+      "{panel}"
+    ],
+    "description": "Insert a Jira panel with optional styling parameters."
+  }
+}
