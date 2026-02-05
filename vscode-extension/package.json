@@ -1,0 +1,21 @@
+{
+  "name": "jira-formatting-snippets",
+  "displayName": "Jira Formatting Snippets",
+  "description": "Insert Jira Text Formatting Notation quickly in Markdown using handy snippets.",
+  "version": "0.1.0",
+  "publisher": "custom",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "contributes": {
+    "snippets": [
+      {
+        "language": "markdown",
+        "path": "./snippets/jira-formatting.json"
+      }
+    ]
+  }
+}
